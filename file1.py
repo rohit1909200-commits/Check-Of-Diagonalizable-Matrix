@@ -24,7 +24,7 @@ def check_diag_matrix():
     values, eigen_vectors = np.linalg.eig(arr)
     print(f"The eigen values are: {values}")
     
-    if (len(set(values)) == 1):
+    if (len(set(values)) == 3):
         return flag
 
     #TODO 3: Using eigen values to find the eigen vectors.
